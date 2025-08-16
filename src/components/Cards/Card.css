@@ -1,0 +1,34 @@
+.Cards{
+    width: 32%;
+    height: 100%;
+    /* background-color: black; */
+    border-radius: 10px;
+}
+
+.CardImage{
+    width: 100%;
+    height: 60%;
+    /* background-color: purple; */
+    object-fit: cover;
+}
+.CardImage >img{
+    width: 100%;
+    height: 100%;
+}
+
+.CardText{
+    width: 100%;
+    height: 32%;
+    /* background-color: pink; */
+    margin-top: 20px;
+}
+
+.CardText >h2{
+    /* margin-top: 10px; */
+    color: white;
+}
+
+.CardText >h4{
+    margin-top: 10px;
+    color: white;
+}

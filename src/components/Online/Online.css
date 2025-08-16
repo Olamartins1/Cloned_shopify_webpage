@@ -1,0 +1,184 @@
+.Online{
+    width: 95%;
+    height: max-content;
+    /* background-color: red; */
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.OnlineContainer{
+    width: 95%;
+    height: 90%;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.OnlineTexts{
+    width: 100%;
+    height: 20%;
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+.OnlineTextHold{
+    display: flex;
+    flex-direction: column;
+}
+
+.OnlineTextHold >h4{
+    font-size: 20px;
+    color: aqua;
+}
+
+.OnlineTextHold >h1{
+    font-size: 43px;
+    color: white;
+    margin-top: 20px;
+    margin-left: -45px ;
+    width: 60%;
+}
+
+.OnlineH{
+    width: 40%;
+    height: 40%;
+    /* background-color: orange; */
+    margin-top: 110px;
+}
+
+.OnlineH >h4{
+    color: white;
+}
+
+.OnlineImage{
+    width: 100%;
+    height: 75%;
+    /* background-color: pink; */
+    /* margin-top: 10px; */
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.OnlineImage >img{
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+}
+
+.Forest{
+    width: 95%;
+    height: 90vh;
+    /* background-color: red; */
+    display: flex;
+    /* justify-content: center; */
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.forestImg1{
+    width: 33%;
+    height: 100%;
+    background: linear-gradient(#071D1F, #213A3C);
+    border-radius: 10px;
+    object-fit: cover;
+}
+.forestImg{
+    width: 100%;
+    height: 70%;
+    /* background-color: orange; */
+}
+
+.forestImg > img{
+    width: 100%;
+    height: 100%;
+}
+
+.forestText1{
+    width: 100%;
+    height: 20%;
+    /* background-color: aquamarine; */
+    color: white;
+    margin-top: 60px;
+}
+.forestText1 >h2 {
+    color: white;
+    /* margin-top: 10px; */
+}
+
+.forestText1 >h4 {
+    color: white;
+    margin-top: 10px;
+}
+
+.ForestImage2{
+    width: 33%;
+    height: 100%;
+    background: linear-gradient(#071D1F, #213A3C);
+    border-radius: 10px;
+    object-fit: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.forestImage{
+    width: 100%;
+    height: 75%;
+    /* background-color: orange; */
+}
+
+.forestImage > img {
+    width: 100%;
+    height: 100%;
+}
+
+.forestText2{
+    width: 90%;
+    height: 20%;
+    /* background-color: aquamarine; */
+    color: white;
+    margin-top: 20px;
+}
+
+.forestText2 >h4{
+    margin-top: 10px;
+}
+
+.forestImg3{
+    width: 33%;
+    height: 100%;
+    background: linear-gradient(#071D1F, #213A3C);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Forestimg{
+    width: 100%;
+    height: 70%;
+    /* background-color: orange; */
+}
+.forestText3{
+    width: 95%;
+    height: 20%;
+    /* background-color: aquamarine; */
+    color: white;
+    margin-top: 45px;
+}
+.forestText3 >h2{
+    font-size: 20px;
+    font-weight: 200;
+    
+}
+.forestText3 >h4{
+    /* font-size: 20px; */
+    font-weight: 200;
+    margin-top: 10px;
+}
